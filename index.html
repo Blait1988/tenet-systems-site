@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tenet Systems</title><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#08090a"><link rel="canonical" href="https://www.tenetsystem.it/en/"><noscript><meta http-equiv="refresh" content="0;url=/en/"></noscript><script>
+      (function () {
+        var pick = "en";
+        try {
+          var saved = localStorage.getItem("tenet-lang");
+          if (saved === "it" || saved === "en") {
+            pick = saved;
+          } else {
+            var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+            for (var i = 0; i < prefs.length; i++) {
+              var p = String(prefs[i]).slice(0, 2).toLowerCase();
+              if (p === "it" || p === "en") {
+                pick = p;
+                break;
+              }
+            }
+          }
+        } catch (e) {}
+        location.replace("/" + pick + "/");
+      })();
+    </script><link rel="stylesheet" href="/_astro/global.CUFgk5iR.css"></head> <body> <main id="main" class="container" style="padding-block: 6rem"> <p class="eyebrow">Tenet Systems</p> <p style="margin-top: 1rem"> <a href="/en/">English</a> · <a href="/it/">Italiano</a> </p> </main> </body></html>

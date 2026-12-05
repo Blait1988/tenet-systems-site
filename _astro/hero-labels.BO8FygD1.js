@@ -1,0 +1,1 @@
+function f(n){const e=document.createElement("canvas");e.width=2048,e.height=320;const t=e.getContext("2d");return t.fillStyle="#ffffff",t.font='800 210px "Montserrat", system-ui, sans-serif',t.textBaseline="middle",t.letterSpacing="26px",t.fillText(n,36,170),e}export{f as drawLabel};
