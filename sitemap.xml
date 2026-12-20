@@ -37,6 +37,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tenetsystems.it/en/intelligence/"/>
   </url>
   <url>
+    <loc>https://tenetsystems.it/en/intelligence/logistics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tenetsystems.it/en/intelligence/logistics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tenetsystems.it/it/intelligence/logistica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tenetsystems.it/en/intelligence/logistics/"/>
+  </url>
+  <url>
+    <loc>https://tenetsystems.it/it/intelligence/logistica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tenetsystems.it/en/intelligence/logistics/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tenetsystems.it/it/intelligence/logistica/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tenetsystems.it/en/intelligence/logistics/"/>
+  </url>
+  <url>
     <loc>https://tenetsystems.it/en/work/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://tenetsystems.it/en/work/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://tenetsystems.it/it/progetti/"/>
